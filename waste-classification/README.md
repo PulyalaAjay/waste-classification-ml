@@ -2,7 +2,7 @@
 
 > Classifying India's 62M+ ton annual waste problem, one image at a time.
 
-**Built by [Pulyala Ajay Kumar](https://www.linkedin.com/in/ajaytrpx)** — Final-year B.Tech (AI & ML), Malla Reddy College of Engineering and Technology
+**Built by [Pulyala Ajay Kumar](https://www.linkedin.com/in/ajay-kumar-pulyala)** — B.Tech graduate in Artificial Intelligence and Machine Learning
 
 ---
 
@@ -27,7 +27,7 @@
 - Real-time user feedback on lighting, focus, and framing
 - Confidence score display with low-confidence flagging
 
-**Try the live demo:** [wastewise.streamlit.app](#) *(update with your URL)*
+**Live demo:** A verified public deployment URL has not yet been added. The application can be run locally after preparing the required files and dependencies.
 
 ---
 
@@ -163,8 +163,8 @@ waste-classification/
 
 ```bash
 # Clone
-git clone https://github.com/ajaytrpx/waste-classification.git
-cd waste-classification
+git clone https://github.com/PulyalaAjay/waste-classification-ml.git
+cd waste-classification-ml/waste-classification
 
 # Install dependencies
 pip install -r requirements.txt
@@ -217,5 +217,5 @@ MIT License — see [LICENSE](LICENSE)
 ## 🙋 About Me
 
 **Pulyala Ajay Kumar** — B.Tech AI & ML, Malla Reddy College of Engineering, Hyderabad  
-CGPA: 7.9/10 · AWS Cloud Foundations · Salesforce Developer Certified  
-📧 ajaytrpx@gmail.com · [LinkedIn](https://linkedin.com/in/ajaytrpx) · [GitHub](https://github.com/ajaytrpx)
+CGPA: 8.09/10 · AWS Cloud Foundations · Salesforce Developer / Agentblazer Champion Program  
+📧 ajaytrpx@gmail.com · [LinkedIn](https://www.linkedin.com/in/ajay-kumar-pulyala) · [GitHub](https://github.com/PulyalaAjay)
